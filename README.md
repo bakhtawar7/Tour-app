@@ -31,5 +31,3 @@ src/
   data/         tours.js and testimonials.js, plain arrays used as fake data
 ```
 
-all photos are pulled from unsplash urls, swap them for your own images
-by editing `src/data/tours.js`.
