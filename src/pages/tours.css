@@ -1,0 +1,65 @@
+.tourstoolbar {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 20px 24px;
+  background: var(--paper);
+  border-radius: var(--radius);
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.toolbarfield {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.toolbarfield label {
+  font-size: 12px;
+  font-family: var(--font-mono);
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.toolbarfield select {
+  padding: 8px 12px;
+  border-radius: var(--radius);
+  border: 1px solid var(--sand-dark);
+  background: var(--sand);
+  font-size: 14px;
+}
+
+.rangefield {
+  flex: 1;
+  min-width: 200px;
+}
+
+.rangefield input {
+  width: 100%;
+}
+
+.resultscount {
+  margin-left: auto;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--teal-dark);
+}
+
+.noresults {
+  text-align: center;
+  color: var(--ink-soft);
+  padding: 40px 0;
+}
+
+@media (max-width: 600px) {
+  .tourstoolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .resultscount {
+    margin-left: 0;
+  }
+}

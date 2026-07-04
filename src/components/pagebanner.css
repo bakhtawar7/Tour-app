@@ -1,0 +1,27 @@
+.pagebanner {
+  background: var(--ink);
+  color: var(--sand);
+  padding: 70px 0 50px;
+}
+
+.pagebanner .eyebrow {
+  color: var(--mustard);
+}
+
+.pagebanner h1 {
+  color: var(--sand);
+  font-size: clamp(30px, 5vw, 46px);
+  margin: 10px 0 14px;
+}
+
+.pagebanner .crumb {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: rgba(244, 236, 218, 0.7);
+}
+
+.pagebanner .crumb a {
+  color: var(--sand);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

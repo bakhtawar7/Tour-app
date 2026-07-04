@@ -1,0 +1,91 @@
+.contactgrid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 50px;
+}
+
+.infoitem {
+  display: flex;
+  gap: 16px;
+  padding: 18px 0;
+  border-top: 1px dashed var(--sand-dark);
+  align-items: flex-start;
+}
+
+.infoitem svg {
+  color: var(--teal);
+  font-size: 20px;
+  margin-top: 4px;
+}
+
+.infoitem h4 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.infoitem p {
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.contactformcard {
+  background: var(--paper);
+  border-radius: var(--radius);
+  padding: 34px;
+  box-shadow: 0 12px 30px rgba(27, 43, 40, 0.08);
+}
+
+.contactformcard label {
+  display: block;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin: 16px 0 6px;
+}
+
+.contactformcard label:first-child {
+  margin-top: 0;
+}
+
+.contactformcard input,
+.contactformcard textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: var(--radius);
+  border: 1px solid var(--sand-dark);
+  background: var(--sand);
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  resize: vertical;
+}
+
+.contactformcard input:focus,
+.contactformcard textarea:focus {
+  outline: 2px solid var(--teal);
+  outline-offset: 1px;
+}
+
+.contactformcard button {
+  margin-top: 22px;
+}
+
+.sentmessage {
+  text-align: center;
+  padding: 40px 0;
+}
+
+.sentmessage h3 {
+  color: var(--teal-dark);
+  margin-bottom: 10px;
+}
+
+.sentmessage p {
+  color: var(--ink-soft);
+}
+
+@media (max-width: 860px) {
+  .contactgrid {
+    grid-template-columns: 1fr;
+  }
+}

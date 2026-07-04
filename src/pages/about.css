@@ -1,0 +1,78 @@
+.aboutintrogrid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.aboutintrogrid p {
+  color: var(--ink-soft);
+  margin-bottom: 16px;
+  font-size: 15.5px;
+}
+
+.aboutintrogrid img {
+  border-radius: var(--radius);
+  height: 420px;
+  object-fit: cover;
+}
+
+.counters {
+  background: var(--ink);
+  padding: 60px 0;
+}
+
+.countersgrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  text-align: center;
+}
+
+.counters .statnum {
+  color: var(--sand);
+  font-size: 34px;
+}
+
+.counters .statlabel {
+  color: rgba(244, 236, 218, 0.65);
+}
+
+.teamgrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 26px;
+}
+
+.teamcard img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  margin-bottom: 14px;
+}
+
+.teamcard h4 {
+  font-size: 17px;
+  margin-bottom: 4px;
+}
+
+.teamcard p {
+  color: var(--teal-dark);
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+
+@media (max-width: 860px) {
+  .aboutintrogrid {
+    grid-template-columns: 1fr;
+  }
+
+  .countersgrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .teamgrid {
+    grid-template-columns: 1fr;
+  }
+}

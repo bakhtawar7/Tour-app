@@ -1,0 +1,175 @@
+.detailsgrid {
+  display: grid;
+  grid-template-columns: 1.6fr 0.9fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.gallerymain img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  border-radius: var(--radius);
+}
+
+.gallerythumbs {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.gallerythumbs button {
+  padding: 0;
+  background: none;
+  border-radius: var(--radius);
+  overflow: hidden;
+  width: 90px;
+  height: 64px;
+  opacity: 0.55;
+  border: 2px solid transparent;
+}
+
+.gallerythumbs button.active {
+  opacity: 1;
+  border-color: var(--brick);
+}
+
+.gallerythumbs img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detailsquickstats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 26px 0;
+  padding: 16px 0;
+  border-top: 1px dashed var(--sand-dark);
+  border-bottom: 1px dashed var(--sand-dark);
+}
+
+.detailsquickstats span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.tourdetails h3 {
+  font-size: 21px;
+  margin: 30px 0 14px;
+}
+
+.detailsdesc {
+  color: var(--ink-soft);
+  font-size: 15px;
+  max-width: 620px;
+}
+
+.itinerarylist li {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-top: 1px dashed var(--sand-dark);
+  font-size: 14.5px;
+  color: var(--ink-soft);
+}
+
+.itinerarylist li svg {
+  color: var(--teal);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+
+.bookingcard {
+  background: var(--paper);
+  border-radius: var(--radius);
+  padding: 28px;
+  position: sticky;
+  top: 100px;
+  box-shadow: 0 12px 30px rgba(27, 43, 40, 0.08);
+}
+
+.bookingprice {
+  font-size: 15px;
+  color: var(--ink-soft);
+  margin-bottom: 20px;
+}
+
+.bookingprice span {
+  font-family: var(--font-display);
+  font-size: 30px;
+  color: var(--ink);
+  margin-right: 4px;
+}
+
+.bookinglabel {
+  font-size: 12px;
+  font-family: var(--font-mono);
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.travelerstepper {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin: 10px 0 24px;
+}
+
+.travelerstepper button {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--sand);
+  font-size: 18px;
+}
+
+.bookingtotal {
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+  padding: 16px 0;
+  border-top: 1px dashed var(--sand-dark);
+  margin-bottom: 20px;
+}
+
+.bookingbtn {
+  width: 100%;
+  text-align: center;
+}
+
+.bookingnote {
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin-top: 12px;
+  text-align: center;
+}
+
+.notfound {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.notfound h2 {
+  margin-bottom: 10px;
+}
+
+.notfound p {
+  color: var(--ink-soft);
+  margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+  .detailsgrid {
+    grid-template-columns: 1fr;
+  }
+
+  .bookingcard {
+    position: static;
+  }
+}
